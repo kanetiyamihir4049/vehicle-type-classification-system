@@ -1,0 +1,16 @@
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+outputs/
+
+data/train/
+data/mio_subset/
+data/mio_subset_small/
+
+models/vehicle_classifier.keras
+models/labels.json
+models/detector/frozen_inference_graph.pb
+models/detector/ssd_mobilenet_v2_coco_2018_03_29.pbtxt

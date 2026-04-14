@@ -1,0 +1,164 @@
+HOW TO RUN THIS CODE
+
+This project is now set up for Indian roads.
+
+You do not need to understand the code to run it.
+Just follow these steps in order.
+
+STEP 1: OPEN THE PROJECT FOLDER
+
+Open this folder on your computer:
+
+C:\Users\Rudraksh\Desktop\vehicle detection
+
+
+STEP 2: OPEN POWERSHELL IN THIS FOLDER
+
+In Windows:
+
+1. Open the folder
+2. Click the address bar
+3. Type:
+
+powershell
+
+4. Press Enter
+
+
+STEP 3: INSTALL PACKAGES
+
+Run this command:
+
+python -m pip install -r requirements.txt
+
+Wait until installation finishes.
+
+
+STEP 4: ADD YOUR TRAINING IMAGES
+
+Put your images inside these folders:
+
+data\indian_roads\train\bike
+data\indian_roads\train\bus
+data\indian_roads\train\car
+data\indian_roads\train\truck
+data\indian_roads\train\van
+data\indian_roads\train\three_wheeler
+
+Use:
+
+- bike = motorcycles and scooters
+- bus = buses and minibuses
+- car = hatchbacks, sedans, SUVs
+- truck = heavy goods vehicles
+- van = passenger vans and light vans
+- three_wheeler = auto rickshaw, tuk-tuk, passenger tempo, cargo tempo
+
+Important:
+
+- Put the image in the correct folder
+- Add many images for each class
+- Try to keep the number of images balanced
+
+
+STEP 5: OPTIONAL TEST IMAGE
+
+If you want to test one image quickly, put one image here:
+
+data\indian_roads\test_inputs\sample.jpg
+
+
+STEP 6: TRAIN THE MODEL
+
+Run this command:
+
+.\run_indian_train.bat
+
+This will train the model using your Indian-road dataset.
+
+It may take some time depending on your computer.
+
+
+STEP 7: START THE APP
+
+After training is finished, run:
+
+.\run_indian_app.bat
+
+Your browser should open automatically.
+
+If it does not open automatically, copy the link shown in PowerShell.
+Usually it is:
+
+http://localhost:8501
+
+
+STEP 8: USE THE APP
+
+In the app:
+
+- Use Single Image to test one image
+- Use Batch Analysis to test multiple traffic images
+
+
+STEP 9: QUICK TEST WITHOUT OPENING THE APP
+
+If you placed a file at:
+
+data\indian_roads\test_inputs\sample.jpg
+
+You can run:
+
+.\run_indian_prediction.bat
+
+The output image will be saved here:
+
+outputs\indian_roads\sample_result.png
+
+
+STEP 10: IF POWERSHELL SAYS COMMAND NOT FOUND
+
+Always use .\ before .bat files.
+
+Correct:
+
+.\run_indian_train.bat
+.\run_indian_app.bat
+.\run_indian_prediction.bat
+
+Wrong:
+
+run_indian_train.bat
+run_indian_app.bat
+run_indian_prediction.bat
+
+
+STEP 11: IF RESULTS ARE NOT GOOD
+
+Do these things:
+
+1. Add more images to the training folders
+2. Add more Indian-road images
+3. Add more three_wheeler images if autos are not detected well
+4. Train again using:
+
+.\run_indian_train.bat
+
+
+SUMMARY OF MAIN COMMANDS
+
+Install:
+
+python -m pip install -r requirements.txt
+
+Train:
+
+.\run_indian_train.bat
+
+Run app:
+
+.\run_indian_app.bat
+
+Quick test:
+
+.\run_indian_prediction.bat

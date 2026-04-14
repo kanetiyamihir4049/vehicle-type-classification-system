@@ -1,0 +1,25 @@
+=============================================
+ INDIAN ROAD VEHICLE DETECTION SYSTEM
+ How to Run — Super Simple!
+=============================================
+
+WHAT YOU NEED:
+  - Python (any version) installed
+    Download: https://www.python.org/downloads/
+    ⚠️  Check "Add Python to PATH" when installing!
+
+HOW TO RUN (Windows):
+  Just double-click:  SETUP_AND_RUN.bat
+  That's it! Browser opens automatically.
+
+HOW TO RUN (Mac/Linux):
+  Open Terminal here, then type:
+    bash setup_and_run.sh
+
+OPEN THE APP:
+  http://localhost:8501
+
+=============================================
+ NO TRAINING NEEDED — model is included!
+ Works with ANY Python version!
+=============================================
